@@ -1,0 +1,19 @@
+# build intermediates
+build/
+build_variants/
+build_check*/
+Final-Build/
+work_zh/
+*.log
+
+# python
+__pycache__/
+*.pyc
+
+# android signing
+*.idsig
+
+# os
+.DS_Store
+Thumbs.db
+*.tmp
